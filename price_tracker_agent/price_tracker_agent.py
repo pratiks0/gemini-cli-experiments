@@ -8,14 +8,14 @@ import time
 # --- CONFIGURATION ---
 PRODUCT_URL = "http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
 DESIRED_PRICE = 60.00
-EMAIL_TO = "pratik99672@gmail.com"
+EMAIL_TO = ""
 
 # Your email credentials for sending notifications
 # IMPORTANT: For security, use environment variables or an App Password for Gmail
 # if you have 2-Factor Authentication enabled.
 # DO NOT hardcode your main email password here in a real application.
-FROM_EMAIL = "pratik99672@gmail.com"
-EMAIL_PASSWORD = "pinkupratik"
+FROM_EMAIL = ""
+EMAIL_PASSWORD = ""
 
 def get_product_price(url):
     """Scrapes the price of a product from a given URL."""
